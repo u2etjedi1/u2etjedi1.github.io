@@ -1,6 +1,6 @@
-# Hello, je suis Paul MIORIN
+# Hello, I'm Paul MIORIN
 
-Étudiant en première année de la filière Numérique à l'ENSEEIHT, après deux ans de CPGE à La Rochelle.
+Étudiant en deuxième année de la filière Numérique, spécialité imagerie et multimédia à l'ENSEEIHT, après deux ans de CPGE à La Rochelle.
 
 ## À propos de moi
 Passionné par les sciences et les nouvelles technologies, je me spécialise en informatique.
